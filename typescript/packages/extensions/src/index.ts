@@ -23,3 +23,6 @@ export * from "./erc20-approval-gas-sponsoring";
 
 // Builder Code extension (ERC-8021)
 export * from "./builder-code";
+
+// Agent Trust extension (delivery attestation verification)
+export * from "./agent-trust";

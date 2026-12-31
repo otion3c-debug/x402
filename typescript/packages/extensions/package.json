@@ -20,6 +20,9 @@
       ],
       "builder-code": [
         "./dist/cjs/builder-code/index.d.ts"
+      ],
+      "agent-trust": [
+        "./dist/cjs/agent-trust/index.d.ts"
       ]
     }
   },
@@ -133,6 +136,16 @@
       "require": {
         "types": "./dist/cjs/builder-code/index.d.ts",
         "default": "./dist/cjs/builder-code/index.js"
+      }
+    },
+    "./agent-trust": {
+      "import": {
+        "types": "./dist/esm/agent-trust/index.d.mts",
+        "default": "./dist/esm/agent-trust/index.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/agent-trust/index.d.ts",
+        "default": "./dist/cjs/agent-trust/index.js"
       }
     }
   },
